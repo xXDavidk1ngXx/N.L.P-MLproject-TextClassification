@@ -1,0 +1,145 @@
+mean_test_score,std_test_score,rank_test_score,params
+0.9542666643394482,0.031095559710805343,1,"{'clf': LinearSVC(), 'clf__C': 0.5, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+0.9542666643394482,0.031095559710805343,1,"{'clf': LinearSVC(), 'clf__C': 1.0, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+0.9501886501550508,0.028878794433264868,3,"{'clf': LinearSVC(), 'clf__C': 2.0, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': TfidfVectorizer(stop_words='english')}"
+0.9501886501550508,0.028878794433264868,3,"{'clf': LinearSVC(), 'clf__C': 1.0, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': TfidfVectorizer(stop_words='english')}"
+0.9501886501550508,0.028878794433264868,3,"{'clf': LinearSVC(), 'clf__C': 0.5, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': TfidfVectorizer(stop_words='english')}"
+0.9500113451905119,0.025497939524662137,6,"{'clf': LinearSVC(), 'clf__C': 2.0, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+0.9500113451905119,0.025497939524662137,6,"{'clf': LinearSVC(), 'clf__C': 2.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': TfidfVectorizer(stop_words='english')}"
+0.9500113451905119,0.025497939524662137,6,"{'clf': LinearSVC(), 'clf__C': 2.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+0.9500113451905119,0.025497939524662137,6,"{'clf': LinearSVC(), 'clf__C': 1.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+0.9453577322806547,0.03586399848953886,10,"{'clf': LinearSVC(), 'clf__C': 2.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': 'drop'}"
+0.9451804273161157,0.03317639896518883,11,"{'clf': LinearSVC(), 'clf__C': 1.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': TfidfVectorizer(stop_words='english')}"
+0.9413156930165989,0.03994398342410766,12,"{'clf': LinearSVC(), 'clf__C': 0.5, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': TfidfVectorizer(stop_words='english')}"
+0.9413156930165989,0.03994398342410766,12,"{'clf': LinearSVC(), 'clf__C': 0.5, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+0.9409251081671796,0.03535232792274391,14,"{'clf': LinearSVC(), 'clf__C': 0.5, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': 'drop'}"
+0.9409251081671796,0.03535232792274391,14,"{'clf': LinearSVC(), 'clf__C': 1.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': 'drop'}"
+0.9372347068131395,0.03623771694085631,16,"{'clf': LinearSVC(), 'clf__C': 1.0, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': 'drop'}"
+0.9331566926287422,0.03226933427443865,17,"{'clf': LinearSVC(), 'clf__C': 2.0, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': 'drop'}"
+0.9318198348521799,0.03689247850117147,18,"{'clf': LinearSVC(), 'clf__C': 0.5, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': 'drop'}"
+0.922550567197819,0.024978405007107896,19,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 2.0, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': 'drop'}"
+0.9199861588168681,0.045009129262778655,20,"{'clf': LinearSVC(), 'clf__C': 2.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': 'drop', 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+0.9193351886209029,0.034835501453037813,21,"{'clf': LinearSVC(), 'clf__C': 2.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': 'drop', 'pre__word': TfidfVectorizer(stop_words='english')}"
+0.9186858328983021,0.03072217907314219,22,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 2.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': 'drop'}"
+0.9186858328983021,0.03072217907314219,22,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 1.0, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+0.9186858328983021,0.03072217907314219,22,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 2.0, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': TfidfVectorizer(stop_words='english')}"
+0.9186858328983021,0.03072217907314219,22,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 1.0, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': TfidfVectorizer(stop_words='english')}"
+0.9186858328983021,0.03072217907314219,22,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 2.0, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+0.9152947845804988,0.03689977882767705,27,"{'clf': LinearSVC(), 'clf__C': 1.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': 'drop', 'pre__word': TfidfVectorizer(stop_words='english')}"
+0.914253208784827,0.025902895208701825,28,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 2.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': TfidfVectorizer(stop_words='english')}"
+0.914253208784827,0.025902895208701825,28,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 1.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+0.914253208784827,0.025902895208701825,28,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 2.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+0.914253208784827,0.025902895208701825,28,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 1.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': TfidfVectorizer(stop_words='english')}"
+0.9104795389317228,0.043966140661368974,32,"{'clf': LinearSVC(), 'clf__C': 0.5, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': 'drop', 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+0.9104795389317228,0.043966140661368974,32,"{'clf': LinearSVC(), 'clf__C': 1.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': 'drop', 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+0.9064403917595406,0.029832772027898233,34,"{'clf': LinearSVC(), 'clf__C': 0.5, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': 'drop', 'pre__word': TfidfVectorizer(stop_words='english')}"
+0.9051153523455225,0.02478471687234787,35,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 0.5, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': TfidfVectorizer(stop_words='english')}"
+0.9051153523455225,0.02478471687234787,35,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 0.5, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+0.9047170585846016,0.0320587268714104,37,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 1.0, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': 'drop'}"
+0.9047170585846016,0.0320587268714104,37,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 1.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': 'drop'}"
+0.9002844344711264,0.025120370421020055,39,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 0.5, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': TfidfVectorizer(stop_words='english')}"
+0.9002844344711264,0.025120370421020055,39,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 0.5, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+0.9002844344711264,0.025120370421020055,39,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 0.5, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': 'drop'}"
+0.8949688198531861,0.030333915930271745,42,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 0.5, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()),
+                ('scale', StandardScaler(with_mean=False))]), 'pre__word': 'drop'}"
+0.8917243419106773,0.0303856715286326,43,"{'clf': LinearSVC(), 'clf__C': 2.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': 'drop', 'pre__word': 'drop'}"
+0.8887652030509173,0.03928000978238764,44,"{'clf': LinearSVC(), 'clf__C': 1.0, 'pre__char': 'drop', 'pre__num': 'drop', 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+0.8815575922839974,0.037537555962801256,45,"{'clf': LinearSVC(), 'clf__C': 1.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': 'drop', 'pre__word': 'drop'}"
+0.8809521299956083,0.029956880407948742,46,"{'clf': LinearSVC(), 'clf__C': 2.0, 'pre__char': 'drop', 'pre__num': 'drop', 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+0.8798763141620285,0.03265955044223171,47,"{'clf': LinearSVC(), 'clf__C': 2.0, 'pre__char': 'drop', 'pre__num': 'drop', 'pre__word': TfidfVectorizer(stop_words='english')}"
+0.8785353535353536,0.04595959595959596,48,"{'clf': LinearSVC(), 'clf__C': 1.0, 'pre__char': 'drop', 'pre__num': 'drop', 'pre__word': TfidfVectorizer(stop_words='english')}"
+0.8654030506133253,0.061316253930136844,49,"{'clf': LinearSVC(), 'clf__C': 0.5, 'pre__char': 'drop', 'pre__num': 'drop', 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+0.865211983426825,0.02362038327281186,50,"{'clf': LinearSVC(), 'clf__C': 0.5, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': 'drop', 'pre__word': 'drop'}"
+0.8459753012944502,0.07741179961993333,51,"{'clf': LinearSVC(), 'clf__C': 0.5, 'pre__char': 'drop', 'pre__num': 'drop', 'pre__word': TfidfVectorizer(stop_words='english')}"
+0.8178834209268991,0.0598193880638235,52,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 2.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': 'drop', 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+0.7952136752136753,0.05561627188420581,53,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 2.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': 'drop', 'pre__word': TfidfVectorizer(stop_words='english')}"
+0.7200956937799043,0.10746875708139544,54,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 1.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': 'drop', 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+0.7103439960501786,0.10903287970250025,55,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 2.0, 'pre__char': 'drop', 'pre__num': 'drop', 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+0.689084249084249,0.088245521521439,56,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 1.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': 'drop', 'pre__word': TfidfVectorizer(stop_words='english')}"
+0.6627642276422764,0.0684114731637209,57,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 2.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': 'drop', 'pre__word': 'drop'}"
+0.5789427712228072,0.11217370684612762,58,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 2.0, 'pre__char': 'drop', 'pre__num': 'drop', 'pre__word': TfidfVectorizer(stop_words='english')}"
+0.41002028397565926,0.09455114547672686,59,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 0.5, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': 'drop', 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+0.39589754397056626,0.12170709614508829,60,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 1.0, 'pre__char': 'drop', 'pre__num': 'drop', 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+0.39000896057347667,0.08718527481461354,61,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 1.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': 'drop', 'pre__word': 'drop'}"
+0.36155728587319247,0.04739515387529502,62,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 0.5, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': 'drop', 'pre__word': TfidfVectorizer(stop_words='english')}"
+0.31417907021911473,0.06843496471374398,63,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 1.0, 'pre__char': 'drop', 'pre__num': 'drop', 'pre__word': TfidfVectorizer(stop_words='english')}"
+0.03076923076923077,0.03768445758127967,64,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 0.5, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': 'drop', 'pre__word': 'drop'}"
+0.016,0.032,65,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 0.5, 'pre__char': 'drop', 'pre__num': 'drop', 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+0.0,0.0,66,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 0.5, 'pre__char': 'drop', 'pre__num': 'drop', 'pre__word': TfidfVectorizer(stop_words='english')}"
+,,67,"{'clf': LinearSVC(), 'clf__C': 0.5, 'pre__char': 'drop', 'pre__num': 'drop', 'pre__word': 'drop'}"
+,,67,"{'clf': LinearSVC(), 'clf__C': 0.5, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': 'drop'}"
+,,67,"{'clf': LinearSVC(), 'clf__C': 0.5, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': TfidfVectorizer(stop_words='english')}"
+,,67,"{'clf': LinearSVC(), 'clf__C': 0.5, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+,,67,"{'clf': LinearSVC(), 'clf__C': 0.5, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': 'drop'}"
+,,67,"{'clf': LinearSVC(), 'clf__C': 0.5, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': TfidfVectorizer(stop_words='english')}"
+,,67,"{'clf': LinearSVC(), 'clf__C': 0.5, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+,,67,"{'clf': LinearSVC(), 'clf__C': 1.0, 'pre__char': 'drop', 'pre__num': 'drop', 'pre__word': 'drop'}"
+,,67,"{'clf': LinearSVC(), 'clf__C': 1.0, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': 'drop'}"
+,,67,"{'clf': LinearSVC(), 'clf__C': 1.0, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': TfidfVectorizer(stop_words='english')}"
+,,67,"{'clf': LinearSVC(), 'clf__C': 1.0, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+,,67,"{'clf': LinearSVC(), 'clf__C': 1.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': 'drop'}"
+,,67,"{'clf': LinearSVC(), 'clf__C': 1.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': TfidfVectorizer(stop_words='english')}"
+,,67,"{'clf': LinearSVC(), 'clf__C': 1.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+,,67,"{'clf': LinearSVC(), 'clf__C': 2.0, 'pre__char': 'drop', 'pre__num': 'drop', 'pre__word': 'drop'}"
+,,67,"{'clf': LinearSVC(), 'clf__C': 2.0, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': 'drop'}"
+,,67,"{'clf': LinearSVC(), 'clf__C': 2.0, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': TfidfVectorizer(stop_words='english')}"
+,,67,"{'clf': LinearSVC(), 'clf__C': 2.0, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+,,67,"{'clf': LinearSVC(), 'clf__C': 2.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': 'drop'}"
+,,67,"{'clf': LinearSVC(), 'clf__C': 2.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': TfidfVectorizer(stop_words='english')}"
+,,67,"{'clf': LinearSVC(), 'clf__C': 2.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+,,67,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 0.5, 'pre__char': 'drop', 'pre__num': 'drop', 'pre__word': 'drop'}"
+,,67,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 0.5, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': 'drop'}"
+,,67,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 0.5, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': TfidfVectorizer(stop_words='english')}"
+,,67,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 0.5, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+,,67,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 0.5, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': 'drop'}"
+,,67,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 0.5, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': TfidfVectorizer(stop_words='english')}"
+,,67,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 0.5, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+,,67,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 1.0, 'pre__char': 'drop', 'pre__num': 'drop', 'pre__word': 'drop'}"
+,,67,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 1.0, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': 'drop'}"
+,,67,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 1.0, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': TfidfVectorizer(stop_words='english')}"
+,,67,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 1.0, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+,,67,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 1.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': 'drop'}"
+,,67,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 1.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': TfidfVectorizer(stop_words='english')}"
+,,67,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 1.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+,,67,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 2.0, 'pre__char': 'drop', 'pre__num': 'drop', 'pre__word': 'drop'}"
+,,67,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 2.0, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': 'drop'}"
+,,67,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 2.0, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': TfidfVectorizer(stop_words='english')}"
+,,67,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 2.0, 'pre__char': 'drop', 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
+,,67,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 2.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': 'drop'}"
+,,67,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 2.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': TfidfVectorizer(stop_words='english')}"
+,,67,"{'clf': LogisticRegression(max_iter=300, solver='liblinear'), 'clf__C': 2.0, 'pre__char': TfidfVectorizer(analyzer='char', min_df=2, ngram_range=(3, 5)), 'pre__num': Pipeline(steps=[('stats', TextStats()), ('scale', MinMaxScaler())]), 'pre__word': TfidfVectorizer(min_df=2, ngram_range=(1, 2), stop_words='english')}"
